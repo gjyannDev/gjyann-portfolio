@@ -29,12 +29,23 @@ export const companies: Company[] = [
     location: "Makati City, Philippines",
     roles: [
       {
-        title: "Software Developer",
+        title: "Full-Stack Engineer",
         start: "2026-09",
         end: "2026-11",
         summary:
-          "Built Moonbreak's React Native app end to end, an AI-powered CRM with RevenueCat payments and an AI agent chat, extended its mobile API layer, and shipped release builds to TestFlight and Google Play internal testing.",
-        skills: ["React Native", "Expo", "Next.js", "RevenueCat", "AI Agents"],
+          "Contributed to Moonbreak, an AI-powered CRM with LLM chat, tool calling and automated AI calls, developing its mobile app and backend APIs for lead tracking and sales automation.\n\nTook ownership of the mobile app, architecting its structure, implementing Zustand state management and building AI chat interfaces in React Native, and managed Android and iOS release pipelines through Google Play Internal Testing and Apple TestFlight.",
+        skills: [
+          "React Native",
+          "Expo",
+          "Zustand",
+          "RevenueCat",
+          "AI Agents",
+          "Langfuse",
+          "LangChain",
+          "LLM",
+          "Stripe",
+          "Next.js",
+        ],
       },
     ],
   },
@@ -49,29 +60,16 @@ export const companies: Company[] = [
         start: "2026-06",
         end: "2026-08",
         summary:
-          "Developed full-stack features with Laravel, Next.js and MySQL, and built Docker dev environments and CI/CD pipelines automating unit, integration, end-to-end, performance, SAST and AI security testing.",
+          "Implemented Docker-based environments and CI/CD pipelines automating unit, integration, E2E and performance testing to reduce manual QA and prevent regressions.\n\nDeveloped full-stack features across multiple client systems spanning MySQL database design, Laravel APIs and Next.js interfaces with TanStack Query, and built SEO-optimized client websites with Payload CMS and WordPress using reusable content models.",
         skills: [
           "Laravel",
           "Next.js",
-          "Tailwind CSS",
+          "TanStack Query",
           "MySQL",
           "Docker",
           "CI/CD",
-        ],
-      },
-      {
-        title: "Full Stack Developer Intern",
-        start: "2026-03",
-        end: "2026-05",
-        summary:
-          "Built full-stack features with Laravel, Next.js and MySQL, created responsive sites and content workflows with WordPress, Elementor and Payload CMS, and debugged application issues to improve stability and user experience.",
-        skills: [
-          "Laravel",
-          "Next.js",
-          "Tailwind CSS",
-          "MySQL",
-          "WordPress",
           "Payload CMS",
+          "WordPress",
         ],
       },
     ],
@@ -80,15 +78,15 @@ export const companies: Company[] = [
     name: "JFE Techno Manila Inc.",
     badge: "JFE",
     type: "Internship",
-    location: "Ortigas City, Philippines",
+    location: "Pasig City, Philippines",
     roles: [
       {
         title: "Software Engineer Intern",
         start: "2025-02",
         end: "2025-11",
         summary:
-          "Built core workflows, backend logic and database integration for the company's internal MBI system, working in an Agile team through sprint planning, stand-ups and backlog refinement.",
-        skills: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy"],
+          "Contributed to the internal MBI system by implementing Vue.js interfaces and developing FastAPI backend services with PostgreSQL and SQLAlchemy to support core business workflows and data integration.\n\nParticipated in Agile development practices, including sprint planning, daily stand-ups, backlog refinement and technical discussions to coordinate feature delivery and resolve development issues.",
+        skills: ["Vue.js", "FastAPI", "PostgreSQL", "SQLAlchemy", "Python"],
       },
     ],
   },

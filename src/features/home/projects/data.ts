@@ -36,6 +36,7 @@ export const projects: Project[] = [
     ],
     links: [
       { label: "source", href: "https://github.com/gjyannDev/cuewise-be" },
+      { label: "live", href: "https://cuewise-fe.vercel.app/" },
     ],
   },
   {

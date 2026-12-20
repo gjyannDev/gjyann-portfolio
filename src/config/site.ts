@@ -32,13 +32,18 @@ export const profile: Profile = {
   name: "Mark Ghian Francis",
   handle: "gjyannDev",
   avatar: "/image/avatar_profile.png",
-  tags: ["full-stack", "ai-engineer"],
+  tags: ["full-stack-engineer", "ui-ux-designer", "agentic-ai-developer"],
   location: "Philippines",
   timeZone: { id: "Asia/Manila", label: "UTC+8" },
   status: { label: "Open to work", available: true },
   links: [
     { label: "github", href: "https://github.com/gjyannDev" },
     { label: "linkedin", href: "https://www.linkedin.com/in/gjyanndev/" },
-    { label: "resume", href: "/pdf/mark-ghian-resume.pdf", primary: true },
+    { label: "behance", href: "https://www.behance.net/gjyannDev" },
+    {
+      label: "resume",
+      href: "/pdf/mark-ghian-francis-resume.pdf",
+      primary: true,
+    },
   ],
 };
