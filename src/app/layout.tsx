@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { plexSans, plexMono } from "@/lib/fonts";
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Footer />
           </MotionProvider>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
