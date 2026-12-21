@@ -84,6 +84,10 @@ export const projects: Project[] = [
     ],
     links: [
       { label: "source", href: "https://github.com/gjyannDev/mtgmeal-mobile" },
+      {
+        label: "live",
+        href: "https://mtgmeal-ivory.vercel.app/",
+      },
     ],
   },
   {
@@ -107,6 +111,10 @@ export const projects: Project[] = [
       {
         label: "source",
         href: "https://github.com/gjyannDev/mtgmeal-backend",
+      },
+      {
+        label: "live",
+        href: "https://mtgmeal-ivory.vercel.app/",
       },
     ],
   },
