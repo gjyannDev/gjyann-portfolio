@@ -122,7 +122,7 @@ export const projects: Project[] = [
     title: "ReliefX – Volunteer Management System UI/UX Design",
     year: 2025,
     type: "personal",
-    image: "/image/reliefx_image.png",
+    image: "/image/reliefx-img.png",
     summary:
       "A UI/UX design for a volunteer management system, built in Figma, where I sharpened my skills in user flows, wireframing, prototyping and interface design.",
     stack: ["Figma", "UI/UX Design", "Prototyping"],
@@ -130,6 +130,21 @@ export const projects: Project[] = [
       {
         label: "behance",
         href: "https://www.behance.net/gallery/217078153/ReliefX-Volunteer-Management-System-UI-UX-Design",
+      },
+    ],
+  },
+  {
+    title: "Richtek Solutions Inc — Company Landing Page",
+    year: 2026,
+    type: "company",
+    image: "/image/richtek-landing-page-img.png",
+    summary:
+      "Designed and developed the corporate landing page for Richtek Solutions Inc as part of my role as a Full Stack Developer. Built a responsive, performance-focused page with a clear hero section, services overview, and a conversion-oriented call-to-action, handling everything from layout and styling to deployment.",
+    stack: ["Figma", "UI/UX Design", "Prototyping"],
+    links: [
+      {
+        label: "behance",
+        href: "https://www.behance.net/gallery/260090327/Richtek-Software-Solutions-UIUX-Design",
       },
     ],
   },
